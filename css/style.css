@@ -1,0 +1,1935 @@
+@font-face {
+  font-family: "Inspire TWDC";
+  src: url("fonts/InspireTWDC.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@media (min-width: 1025px) {
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+  }
+
+  /* ---------------- HEADER ---------------- */
+
+  header {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100vh;
+    /* Pleine hauteur d’écran */
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  header img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+  }
+
+  header h1 {
+    position: absolute;
+    width: 68%;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 35px;
+    line-height: 1.3;
+  }
+
+  header h3 {
+    position: absolute;
+    top: 54%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .txt-email-header {
+    position: absolute;
+    width: 62%;
+    top: 61%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .email-inscription-header {
+    position: absolute;
+    top: 67%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    width: 530px;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .texte-email {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #2c2f38;
+    color: #757575;
+  }
+
+  .bouton-abonner {
+    background-color: #08D6E8;
+    border: none;
+    padding: 12px 20px;
+    width: 150px;
+    font-size: 16px;
+    cursor: pointer;
+    color: black;
+    transition: background-color 0.3s ease;
+  }
+
+  .bouton-abonner:hover {
+    background-color: #26c6da;
+  }
+
+  .economies-header {
+    position: absolute;
+    width: 100%;
+    top: 74%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .asterix-header {
+    position: absolute;
+    width: 30%;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .btn-identifier {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    border-radius: 2px;
+    padding: 10px 20px;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .btn-identifier:hover {
+    background-color: white;
+    color: black;
+  }
+
+  .fleche-bas {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%) rotate(270deg);
+    width: 22px;
+    height: auto;
+    opacity: 0.8;
+  }
+
+  /* ---------------- SECTION "SEULEMENT SUR DISNEY+" ---------------- */
+
+  .seulement-disney {
+    position: relative;
+    background-image: url("../img/original_4.jpeg");
+    background-size: contain;
+    /* pas de zoom */
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-color: black;
+    min-height: 89vh;
+    /* on garde la hauteur plein écran */
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-family: "Inspire TWTC", sans-serif;
+    padding: 100px 0 0 0;
+    /* pas de padding-bottom */
+    margin: 0;
+    padding: 0;
+  }
+
+  .contenu-disney {
+    max-width: 800px;
+    margin-left: 5%;
+    margin: 0;
+    /* AJOUT */
+    padding: 0;
+    /* AJOUT */
+  }
+
+  .seulement-disney h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    margin-top: 220px;
+    margin-left: 75px;
+  }
+
+  .texte-disney {
+    font-size: 16px;
+    color: #C0C0C0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    margin-top: 0;
+    margin-left: 75px;
+  }
+
+  .copyright {
+    font-size: 12px;
+    color: #757575;
+    margin: 0;
+    margin-left: 75px;
+  }
+
+  /* ---------------- TABLEAU ABONNEMENTS ---------------- */
+
+  .abonnements {
+    background-color: #050714;
+    color: white;
+    font-family: "Inspire TWDC", sans-serif;
+    text-align: center;
+    padding: 80px 5% 100px;
+  }
+
+  .abonnements h2 {
+    font-size: 30px;
+    margin-bottom: 60px;
+    font-weight: 600px;
+    margin-bottom: 100px;
+  }
+
+  /* TABLEAU PRINCIPAL */
+  .tableau-abonnement {
+    max-width: 1100px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  /* Lignes et colonnes */
+  .ligne,
+  .ligne-entete {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    /* 1 libellé + 3 offres */
+    align-items: center;
+    border-bottom: 1px solid #1b1e2d;
+    padding: 18px 0;
+  }
+
+  /* Colonne Premium avec fond différent */
+  .ligne .colonne-premium {
+    background-color: #0a0d1a;
+  }
+
+
+  /* Texte des libellés */
+  .libelle {
+    text-align: left;
+    font-size: 14px;
+    color: #c0c0c0;
+    padding-left: 15px;
+  }
+
+  /* Texte dans colonnes */
+  .colonne {
+    text-align: center;
+    font-size: 15px;
+    color: white;
+  }
+
+  /* Icônes images (✔️ et tiret) */
+  .ligne img.symbole {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+    /* garde blanc sur fond sombre */
+    opacity: 0.9;
+  }
+
+  /* Mention en bas */
+  .mentions {
+    margin-top: 30px;
+    font-size: 10px;
+    color: #c0c0c0;
+    text-align: left;
+    max-width: 1000px;
+    margin-left: 215px;
+  }
+
+  /* Evite les écarts entre les sections */
+
+  .seulement-disney,
+  .abonnements {
+    margin: 0;
+    padding: 0;
+    position: relative;
+  }
+
+  .abonnements :first-child {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  /* ECRAN */
+
+  .envies {
+    font-family: 'Inspire TWTC', sans-serif;
+    background-color: #050714;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .envies h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+  }
+
+  .envies p {
+    font-size: 1.1em;
+    color: #d3d3d3;
+    margin-bottom: 40px;
+  }
+
+  .envies-images img {
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  .envies-infos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+  }
+
+  .envies-logo {
+    max-width: 280px;
+    text-align: center;
+  }
+
+  .envies-logo img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 15px;
+  }
+
+  .envies-logo h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    color: #ffffff;
+  }
+
+  .envies-logo p {
+    font-size: 1em;
+    color: #cccccc;
+  }
+
+  /* FAQ */
+
+
+  /* Fond global sur toute la page */
+  html,
+  body {
+    background-color: #050714;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inspire TWTC', sans-serif;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  /* Section FAQ centrée, largeur contrôlée */
+  .faq {
+    color: white;
+    font-family: 'Inspire TWTC', sans-serif;
+    padding: 60px 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .faq h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  /* Chaque question/réponse */
+  .faq-objet {
+    background: #13151D;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    transition: background 0.3s ease;
+  }
+
+  .faq-question {
+    background: transparent;
+    color: white;
+    border: none;
+    width: 100%;
+    text-align: left;
+    padding: 20px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .faq-question:hover {
+    background: #3f4364;
+  }
+
+  .faq-reponse {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #13151D;
+    padding: 0 20px;
+    color: #ddd;
+    font-size: 0.95em;
+    line-height: 1.5;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+  }
+
+  .faq-reponse.open {
+    padding: 20px;
+  }
+
+  /* Icône + / - */
+  .icon {
+    font-weight: bold;
+    font-size: 30px;
+    width: 25px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  /* Couleur quand ouvert */
+  .faq-objet.active .icon {
+    color: white;
+  }
+
+  .faq .faq-reponse {
+    font-family: 'Inspire TWDC', sans-serif;
+    color: #C0C0C0;
+    font-size: 13px;
+
+  }
+
+  .faq .faq-reponse li {
+    margin-bottom: 20px
+  }
+
+  /* FOOTER */
+
+  .footer {
+    background-color: #050714;
+    color: white;
+    font-family: 'Inspire TWTC', sans-serif;
+    text-align: center;
+    padding: 60px 20px 40px;
+  }
+
+  /* --- Section Appareils --- */
+  .footer-appareil h2 {
+    font-size: 2em;
+    margin-bottom: 50px;
+  }
+
+  .appareil-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto 60px;
+  }
+
+  .appareil img {
+    height: 160px;
+    margin-bottom: 25px;
+    margin-left: -75px;
+
+  }
+
+  .appareil h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    margin-left: -75px;
+
+  }
+
+  .appareil ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .appareil li {
+    color: #ccc;
+    font-size: 12px;
+    margin-bottom: 8px;
+    margin-left: -75px;
+
+  }
+
+  /* --- Bas de page --- */
+  .footer-bas {
+    padding-top: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-logo {
+    height: 40px;
+    margin: 20px 0;
+  }
+
+  .footer-liens {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 25px;
+    font-size: 10px;
+    color: #ccc;
+  }
+
+  .footer-liens li {
+    cursor: pointer;
+  }
+
+  .footer-liens li:hover {
+    color: white;
+  }
+
+  .footer-droit {
+    font-size: 10px;
+    color: #aaa;
+    margin-top: 25px;
+    line-height: 1.5;
+  }
+  /* Sélecteur de langue */
+.selecteur-langue {
+  position: relative;
+  display: inline-block;
+}
+
+.btn-langue {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  font-family: 'Inspire TWTC', sans-serif;
+}
+
+.btn-langue:hover {
+  color: white;
+}
+
+.fleche-langue {
+  font-size: 8px;
+}
+
+.menu-langue {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #1a1d29;
+  min-width: 120px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 1000;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.menu-langue.show {
+  display: block;
+}
+
+.langue-option {
+  display: block;
+  padding: 10px 15px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 10px;
+  border-bottom: 1px solid #2a2d39;
+  transition: background-color 0.2s;
+}
+
+.langue-option:hover {
+  background-color: #2a2d39;
+  color: white;
+}
+
+.langue-option:last-child {
+  border-bottom: none;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* TABLETTES */
+
+
+@media (max-width: 1024px) {
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+  }
+
+  /* Empêche tout débordement horizontal */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* ---------------- HEADER ---------------- */
+
+  header {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  header img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+  }
+
+  header h1 {
+    position: absolute;
+    width: 68%;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 30px;
+    line-height: 1.3;
+  }
+
+  header h3 {
+    position: absolute;
+    top: 54%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .txt-email-header {
+    position: absolute;
+    width: 62%;
+    top: 63%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .email-inscription-header {
+    position: absolute;
+    top: 69%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    width: 55%;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .texte-email {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #2c2f38;
+    color: #757575;
+  }
+
+  .bouton-abonner {
+    background-color: #08D6E8;
+    border: none;
+    padding: 12px 20px;
+    width: 25%;
+    font-size: 16px;
+    cursor: pointer;
+    color: black;
+    transition: background-color 0.3s ease;
+  }
+
+  .bouton-abonner:hover {
+    background-color: #26c6da;
+  }
+
+  .economies-header {
+    position: absolute;
+    width: 100%;
+    top: 78%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .asterix-header {
+    position: absolute;
+    width: 30%;
+    top: 87%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .btn-identifier {
+    position: absolute;
+    top: 2%;
+    right: 4%;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    border-radius: 2px;
+    padding: 10px 20px;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .btn-identifier:hover {
+    background-color: white;
+    color: black;
+  }
+
+  .fleche-bas {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%) rotate(270deg);
+    width: 2.2%;
+    height: auto;
+    opacity: 0.8;
+  }
+
+  /* ---------------- SECTION "SEULEMENT SUR DISNEY+" ---------------- */
+
+  .seulement-disney {
+    position: relative;
+    background-image: url("../img/original_4.jpeg");
+    background-size: contain;
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 38vh;
+    color: white;
+    display: flex;
+
+    justify-content: flex-start;
+    font-family: "Inspire TWTC", sans-serif;
+
+  }
+
+  .seulement-disney h2 {
+    font-size: 32px;
+    margin-bottom: 1.;
+    margin-top: 3.5%;
+    margin-left: 12%;
+    width: 40%;
+  }
+
+  .texte-disney {
+    font-size: 16px;
+    color: #C0C0C0;
+    line-height: 1.6;
+    margin-bottom: 2%;
+    margin-top: 0;
+    margin-left: 12%;
+    width: 35%;
+  }
+
+  .copyright {
+    font-size: 12px;
+    color: #757575;
+    margin: 0;
+    margin-left: 12%;
+  }
+
+  /* ---------------- TABLEAU ABONNEMENTS ---------------- */
+
+  .abonnements {
+    background-color: #050714;
+    color: white;
+    font-family: "Inspire TWDC", sans-serif;
+    text-align: center;
+    padding: 80px 5% 100px;
+  }
+
+  .abonnements h2 {
+    font-size: 30px;
+    margin-bottom: 4%;
+  }
+
+  /* TABLEAU PRINCIPAL */
+  .tableau-abonnement {
+    max-width: 95%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 1%;
+    margin-left: 2%;
+    overflow: hidden;
+  }
+
+  /* Lignes et colonnes */
+  .ligne,
+  .ligne-entete {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    /* 1 libellé + 3 offres */
+    align-items: center;
+    border-bottom: 1px solid #1b1e2d;
+    padding: 1.8% 0;
+  }
+
+  /* Colonne Premium avec fond différent */
+  .ligne .colonne-premium {
+    background-color: #0a0d1a;
+  }
+
+
+  /* Texte des libellés */
+  .libelle {
+    text-align: left;
+    font-size: 14px;
+    color: #c0c0c0;
+    padding-left: 1.5%;
+  }
+
+  /* Texte dans colonnes */
+  .colonne {
+    text-align: center;
+    font-size: 15px;
+    color: white;
+  }
+
+  /* Icônes images (✔️ et tiret) */
+  .ligne img.symbole {
+    width: 10%;
+    height: 10%;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  /* Mention en bas */
+  .mentions {
+    margin-top: 3%;
+    font-size: 10px;
+    color: #c0c0c0;
+    text-align: left;
+    width: 95%;
+    margin-left: 2%;
+  }
+
+  .seulement-disney,
+  .abonnements {
+    margin: 0;
+    padding: 0;
+    position: relative;
+  }
+
+  .abonnements :first-child {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  /* ECRAN */
+
+  .envies {
+    font-family: 'Inspire TWTC', sans-serif;
+    background-color: #050714;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .envies h2 {
+    font-size: 32px;
+    margin-bottom: 1%;
+  }
+
+  .envies p {
+    font-size: 18px;
+    color: #d3d3d3;
+    margin-bottom: 2%;
+  }
+
+  .envies-images img {
+    width: 80%;
+    max-width: 90%;
+  }
+
+  .envies-infos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5%;
+  }
+
+  .envies-logo {
+    max-width: 28%;
+    text-align: center;
+  }
+
+  .envies-logo img {
+    width: 25%;
+    height: auto;
+    margin-bottom: 2.5%;
+  }
+
+  .envies-logo h3 {
+    font-size: 1.3em;
+    margin-bottom: 1.5%;
+    color: #ffffff;
+  }
+
+  .envies-logo p {
+    font-size: 16px;
+    color: #cccccc;
+  }
+
+  /* FAQ */
+
+  html,
+  body {
+    background-color: #050714;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inspire TWTC', sans-serif;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  /* Section FAQ centrée, largeur contrôlée */
+  .faq {
+    color: white;
+    font-family: 'Inspire TWTC', sans-serif;
+    padding: 6% 2%;
+    max-width: 95%;
+    margin: 0 auto;
+  }
+
+  .faq h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 4%;
+  }
+
+  /* Chaque question/réponse */
+  .faq-objet {
+    background: #13151D;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 1.5%;
+  }
+
+  .faq-question {
+    background: transparent;
+    color: white;
+    border: none;
+    width: 100%;
+    text-align: left;
+    padding: 20px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .faq-question:hover {
+    background: #3f4364;
+  }
+
+  .faq-reponse {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #13151D;
+    padding: 0 20px;
+    color: #ddd;
+    font-size: 0.95em;
+    line-height: 1.5;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+  }
+
+  .faq-reponse.open {
+    padding: 20px;
+  }
+
+  /* Icône + / - */
+  .icon {
+    font-weight: bold;
+    font-size: 30px;
+    width: 3%;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+
+  .faq .faq-reponse {
+    font-family: 'Inspire TWDC', sans-serif;
+    color: #C0C0C0;
+    font-size: 13px;
+
+  }
+
+  .faq .faq-reponse li {
+    margin-bottom: 1%
+  }
+
+  /* --- Section Appareils --- */
+  .footer-appareil h2 {
+    font-size: 2em;
+    margin-bottom: 50px;
+  }
+
+  .appareil-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 colonnes égales */
+    gap: 3%;
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    justify-items: center;
+    align-items: start;
+  }
+
+  .appareil img {
+    height: 120px;
+    margin-bottom: 25px;
+    margin-left: -24%;
+
+  }
+
+  .appareil h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    margin-left: -24%;
+
+  }
+
+  .appareil ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .appareil li {
+    color: #ccc;
+    font-size: 12px;
+    margin-bottom: 8px;
+    margin-left: -24%;
+
+  }
+
+  /* --- Bas de page --- */
+  .footer {
+    background-color: #050714;
+    color: white;
+    font-family: 'Inspire TWTC', sans-serif;
+    text-align: center;
+    padding: 60px 20px 40px;
+  }
+
+  .footer-bas {
+    padding-top: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-logo {
+    height: 40px;
+    margin: 20px 0;
+  }
+
+  .footer-liens {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 25px;
+    font-size: 10px;
+    color: #ccc;
+  }
+
+  .footer-liens li {
+    cursor: pointer;
+  }
+
+  .footer-liens li:hover {
+    color: white;
+  }
+
+  .footer-droit {
+    font-size: 10px;
+    color: #aaa;
+    margin-top: 25px;
+    line-height: 1.5;
+  }
+  /* TABLETTE - Sélecteur de langue */
+.selecteur-langue {
+  position: relative;
+  display: inline-block;
+}
+
+.btn-langue {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  font-family: 'Inspire TWTC', sans-serif;
+}
+
+.btn-langue:hover {
+  color: white;
+}
+
+.fleche-langue {
+  font-size: 8px;
+}
+
+.menu-langue {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #1a1d29;
+  min-width: 120px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 1000;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.menu-langue.show {
+  display: block;
+}
+
+.langue-option {
+  display: block;
+  padding: 10px 15px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 10px;
+  border-bottom: 1px solid #2a2d39;
+  transition: background-color 0.2s;
+}
+
+.langue-option:hover {
+  background-color: #2a2d39;
+  color: white;
+}
+
+.langue-option:last-child {
+  border-bottom: none;
+}
+
+/* Ajustement pour l'alignement dans la liste du footer */
+.footer-liens .selecteur-langue {
+  margin: 0;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* TELEPHONE */
+
+@media (max-width: 768px) {
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+  }
+
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* ---------------- HEADER ---------------- */
+
+  header {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  header img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+  }
+
+  header h1 {
+    position: absolute;
+    width: 95%;
+    top: 37%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 35px;
+    line-height: 1.3;
+  }
+
+  header h3 {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    width: 75%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .txt-email-header {
+    position: absolute;
+    width: 62%;
+    top: 74%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .email-inscription-header {
+    position: absolute;
+    top: 82%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    width: 95%;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .texte-email {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #2c2f38;
+    color: #757575;
+  }
+
+  .bouton-abonner {
+    background-color: #08D6E8;
+    border: none;
+    padding: 12px 20px;
+    width: 25%;
+    font-size: 14px;
+    cursor: pointer;
+    color: black;
+    transition: background-color 0.3s ease;
+  }
+
+
+  .economies-header {
+    position: absolute;
+    width: 100%;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 12px;
+    line-height: 1.3;
+  }
+
+  .asterix-header {
+    position: absolute;
+    width: 100%;
+    top: 97%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0C0C0;
+    text-align: center;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .btn-identifier {
+    position: absolute;
+    top: 2%;
+    right: 4%;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    border-radius: 2px;
+    padding: 10px 20px;
+    font-family: "Inspire TWTC", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .btn-identifier:hover {
+    background-color: white;
+    color: black;
+  }
+
+  .fleche-bas {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%) rotate(270deg);
+    width: 2.2%;
+    height: auto;
+    opacity: 0.8;
+  }
+
+  /* ---------------- SECTION "SEULEMENT SUR DISNEY+" ---------------- */
+
+  .seulement-disney {
+    position: relative;
+    background-image: url("../img/original_3.jpeg");
+    background-size: contain;
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 38vh;
+    color: white;
+    display: flex;
+
+    justify-content: flex-start;
+    font-family: "Inspire TWTC", sans-serif;
+
+  }
+
+  .seulement-disney h2 {
+    font-size: 16px;
+    margin-bottom: 1.;
+    margin-top: 3.5%;
+    margin-left: 12%;
+    width: 40%;
+  }
+
+  .texte-disney {
+    font-size: 6px;
+    color: #C0C0C0;
+    line-height: 1.6;
+    margin-bottom: 2%;
+    margin-top: 0;
+    margin-left: 12%;
+    width: 35%;
+  }
+
+  .copyright {
+    font-size: 4px;
+    color: #757575;
+    margin: 0;
+    margin-left: 12%;
+    width: 20%;
+  }
+
+  /* ---------------- TABLEAU ABONNEMENTS ---------------- */
+
+  .abonnements {
+    background-color: #050714;
+    color: white;
+    font-family: "Inspire TWDC", sans-serif;
+    text-align: center;
+    padding: 80px 5% 100px;
+  }
+
+  .abonnements h2 {
+    font-size: 24px;
+    margin-bottom: 4%;
+  }
+
+  /* TABLEAU PRINCIPAL */
+  .tableau-abonnement {
+    max-width: 95%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border-radius: 1%;
+    margin-left: 2%;
+    overflow: hidden;
+  }
+
+  /* Lignes et colonnes */
+  .ligne,
+  .ligne-entete {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    /* 1 libellé + 3 offres */
+    align-items: center;
+    border-bottom: 1px solid #1b1e2d;
+    padding: 1.8% 0;
+  }
+
+  /* Colonne Premium avec fond différent */
+  .ligne .colonne-premium {
+    background-color: #0a0d1a;
+  }
+
+
+  /* Texte des libellés */
+  .libelle {
+    text-align: left;
+    font-size: 10px;
+    color: #c0c0c0;
+    padding-left: 1.5%;
+  }
+
+  /* Texte dans colonnes */
+  .colonne {
+    text-align: center;
+    font-size: 10px;
+    color: white;
+  }
+
+  /* Icônes images (✔️ et tiret) */
+  .ligne img.symbole {
+    width: 10%;
+    height: 10%;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  /* Mention en bas */
+  .mentions {
+    margin-top: 3%;
+    font-size: 8px;
+    color: #c0c0c0;
+    text-align: left;
+    width: 95%;
+    margin-left: 2%;
+  }
+
+  .seulement-disney,
+  .abonnements {
+    margin: 0;
+    padding: 0;
+    position: relative;
+  }
+
+  .abonnements :first-child {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  /* ECRAN */
+
+  .envies {
+    font-family: 'Inspire TWTC', sans-serif;
+    background-color: #050714;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .envies h2 {
+    font-size: 24px;
+    margin-bottom: 1%;
+  }
+
+
+
+  .envies-images img {
+    width: 80%;
+    max-width: 90%;
+  }
+
+  .envies-infos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5%;
+  }
+
+  .envies-logo {
+    max-width: 50%;
+    text-align: center;
+  }
+
+  .envies-logo img {
+    width: 40%;
+    height: auto;
+    margin-bottom: 2.5%;
+  }
+
+  .envies-logo h3 {
+    font-size: 18px;
+    margin-bottom: 1.5%;
+    color: #ffffff;
+  }
+
+  .envies-logo p {
+    font-size: 12px;
+    color: #cccccc;
+    margin-bottom: 10%;
+  }
+
+  /* FAQ */
+
+  html,
+  body {
+    background-color: #050714;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inspire TWTC', sans-serif;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  /* Section FAQ centrée, largeur contrôlée */
+  .faq {
+    color: white;
+    font-family: 'Inspire TWTC', sans-serif;
+    padding: 6% 2%;
+    max-width: 95%;
+    margin: 0 auto;
+  }
+
+  .faq h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 4%;
+  }
+
+  /* Chaque question/réponse */
+  .faq-objet {
+    background: #13151D;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 1.5%;
+  }
+
+  .faq-question {
+    background: transparent;
+    color: white;
+    border: none;
+    width: 100%;
+    text-align: left;
+    padding: 20px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .faq-question:hover {
+    background: #3f4364;
+  }
+
+  .faq-reponse {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #13151D;
+    padding: 0 20px;
+    color: #ddd;
+    font-size: 0.95em;
+    line-height: 1.5;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+  }
+
+  .faq-reponse.open {
+    padding: 20px;
+  }
+
+  /* Icône + / - */
+  .icon {
+    font-weight: bold;
+    font-size: 30px;
+    width: 3%;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+
+  .faq .faq-reponse {
+    font-family: 'Inspire TWDC', sans-serif;
+    color: #C0C0C0;
+    font-size: 13px;
+
+  }
+
+  .faq .faq-reponse li {
+    margin-bottom: 1%
+  }
+
+  /* --- Section Appareils --- */
+  .footer-appareil h2 {
+    font-size: 24px;
+    margin-bottom: 10%;
+  }
+
+  .appareil-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* 4 colonnes égales */
+    gap: 3%;
+    max-width: 100%;
+
+
+
+  }
+
+  .appareil img {
+    height: 100px;
+    margin-bottom: 25px;
+    margin-left: -5%;
+
+
+
+  }
+
+  .appareil h3 {
+    font-size: 16 px;
+    margin-bottom: 15px;
+    margin-left: -5%;
+
+  }
+
+  .appareil ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .appareil li {
+    color: #ccc;
+    font-size: 12px;
+    margin-bottom: 8px;
+    margin-left: -5%;
+
+  }
+
+  /* --- Bas de page --- */
+  .footer {
+    background-color: #050714;
+    color: white;
+    font-family: 'Inspire TWTC', sans-serif;
+    text-align: center;
+    padding: 60px 20px 40px;
+  }
+
+  .footer-bas {
+    padding-top: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-logo {
+    height: 40px;
+    margin: 20px 0;
+  }
+
+  .footer-liens {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 25px;
+    font-size: 10px;
+    color: #ccc;
+  }
+
+  .footer-liens li {
+    cursor: pointer;
+  }
+
+  .footer-liens li:hover {
+    color: white;
+  }
+
+  .footer-droit {
+    font-size: 10px;
+    color: #aaa;
+    margin-top: 25px;
+    line-height: 1.5;
+  }
+  /* TELEPHONE - Sélecteur de langue */
+.selecteur-langue {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.btn-langue {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 0;
+  font-family: 'Inspire TWTC', sans-serif;
+}
+
+.btn-langue:hover {
+  color: white;
+}
+
+.fleche-langue {
+  font-size: 10px;
+}
+
+.menu-langue {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #1a1d29;
+  min-width: 140px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 1000;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.menu-langue.show {
+  display: block;
+}
+
+.langue-option {
+  display: block;
+  padding: 12px 15px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 12px;
+  border-bottom: 1px solid #2a2d39;
+  transition: background-color 0.2s;
+}
+
+.langue-option:hover {
+  background-color: #2a2d39;
+  color: white;
+}
+
+.langue-option:last-child {
+  border-bottom: none;
+}
+
+/* Ajustements pour le responsive sur mobile */
+.footer-liens {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px !important;
+}
+
+.footer-liens .selecteur-langue {
+  margin-bottom: 10px;
+}
+
+}
